@@ -1,0 +1,7 @@
+/* Pengganti sederhana untuk responsive.css asli, yang tidak ada di folder proyek. */
+@media (max-width: 991px) {
+    .menu { display: none; }
+    .mabile_menu { display: block; text-align: right; }
+}
+/* Titik navigasi slider menempel pada slider, bukan pada dasar layar. */
+.slider-wrap { position: relative; }
