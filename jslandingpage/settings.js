@@ -1,0 +1,1 @@
+/* jslandingpage/settings.js tidak ada di folder proyek */
